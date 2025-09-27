@@ -1,3 +1,5 @@
+//for accessing this download ntfy app on your mobile phone and create a topic name and put it in the code and see the notifications direct to your phone
+
 import requests
 import time
 
@@ -16,5 +18,6 @@ while True:
         print("Notification sent successfully!")
     except Exception as e:
         print(f"Error sending notification: {e}")
+
 
     time.sleep(60*60) # Wait for 1 hour
